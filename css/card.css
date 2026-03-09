@@ -1,0 +1,7 @@
+@charset "utf-8";
+
+small img { width: 60%; height: 100%; }
+
+.container .card { margin: 10px auto 0; }
+.cardimg { height: 16rem; overflow: hidden; }
+.cardimg > img { width: 100%; }
