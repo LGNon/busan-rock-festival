@@ -1,5 +1,7 @@
 @charset "utf-8";
 
+.headerLogo { min-width: 130px; width: 20%; }
+
 small img { width: 60%; height: 100%; }
 
 .container .card { margin: 10px auto 0; }

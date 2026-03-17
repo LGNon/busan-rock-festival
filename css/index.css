@@ -4,7 +4,11 @@ body {
     overflow-x: hidden; /* 가로 스크롤만 숨김 */
 }
 
+.headerLogo { min-width: 130px; width: 20%; }
+
 .container .row { margin: 0 auto; }
 .container .row .col { margin: 10px 0; }
+
+.h1logo { max-width: 400px; margin: 0 auto; }
 
 .more { height: 80px; width: 50%; line-height: 58px; font-size: 24px; }
